@@ -9,7 +9,7 @@ The goal is to make cybersecurity awareness accessible, engaging, and understand
 
 ## Screenshots
 
-![CYBERAWARE Homepage](screenshots/homepage.png)
+![CYBERAWARE Homepage](Question1.png)
 
 ![CYBERAWARE Quiz](screenshots/quiz.png)
 
