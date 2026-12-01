@@ -32,3 +32,15 @@ At the end users would view their overall score and an option to download their 
 
 Can view other screenshots in the Screenshot Branch.
 
+## Development Process & Acknowledgements
+
+CYBERAWARE was developed with the AI tools alongside my basic knowledge of HTML and CSS to help build and develop the website.
+
+As someone still learning web development and cybersecurity, this project gave me an opportunity to apply what I know, experiment with code, and learn through building a functional website.
+
+### Features in Development
+
+There are parts of the code that were intended for features that I did not fully implement. One example was a planned system to track the number of correct and incorrect answers and record the results in Google Docs.
+
+Although this functionality is not currently available on the live website, it represents part of the development process and features I would have liked to explore further.
+
