@@ -1,20 +1,4 @@
-<!doctype html>
-<html lang="en">
-  <body>
-  <!-- DIGITAL RAIN BACKGROUND: decorative only; hidden from assistive technology -->
-  <canvas id="digital-rain" aria-hidden="true"></canvas>
-  <div class="screen-shade" aria-hidden="true"></div>
 
-  <a class="skip-link" href="#main-content">Skip to game</a>
-
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="CyberSecurity Awareness Challenge home" id="brand-home">
-      <span class="brand-mark" aria-hidden="true">&lt;3</span>
-      <span>CYBER<span class="brand-accent">AWARE</span></span>
-    </a>
-    <div class="header-status"><span class="status-dot" aria-hidden="true"></span> <span
-        class="status-separator"></span> <span></span></div>
-  </header>
 **CYBERAWARE – Think Before You Click**
 
 CYBERAWARE is an interactive cybersecurity awareness website featuring 10 questions designed to help users recognise common online threats and improve their understanding of online safety.
@@ -25,10 +9,10 @@ The goal is to make cybersecurity awareness accessible, engaging, and understand
 
 ## Screenshots
 
-![CYBERAWARE Homepage](Question1.png)
+![CYBERAWARE Homepage](Homepage.png)
 
-![CYBERAWARE Quiz](screenshots/quiz.png)
+![CYBERAWARE Quiz](Question1.png)
+![CYBERAWARE Quiz](Question2.png)
+![CYBERAWARE Quiz](Question2_correction.png)
+![CYBERAWARE Results](Results.png)
 
-![CYBERAWARE Results](screenshots/results.png)
-</body>
-</html>
