@@ -15,13 +15,20 @@ When users open the link, they are welcomed by a landing page featuring the head
 ![CYBERAWARE Homepage](Homepage.png)
 
 Users are presented with 10 questions designed to test their cybersecurity awareness and knowledge of common online threats.Throughout the quiz, users receive cybersecurity tips to help them understand potential threats and develop safer online habits.
+
 ![CYBERAWARE Quiz](Question1.png)
 
 When users select an incorrect answer, they have the option to view the correct answer and understand why it is correct. This makes the quiz an opportunity to learn, not just test their knowledge.
+
 ![CYBERAWARE Quiz](Question2.png)
+
 ![CYBERAWARE Quiz](Question2_correction.png)
+
+At the end users would view their overall score and an option to download their results.
+
 ![CYBERAWARE Results](Results.png)
-![CYBERAWARE Results](Shareable_results.png)
+
+![CYBERAWARE Results](Shareable_result.png)
 
 Can view other screenshots in the Screenshot Branch.
 
